@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+           xsi:noNamespaceSchemaLocation="books.xsd">
+
+    <book>
+        <title>Cloud Computing Concepts</title>
+        <author>Rajkumar Buyya</author>
+        <isbn>9789351195605</isbn>
+        <publisher>Elsevier</publisher>
+        <edition>2</edition>
+        <price>880</price>
+    </book>
+
+    <book>
+        <title>Introduction to Cyber Security</title>
+        <author>Michael Goodrich</author>
+        <isbn>9780133545197</isbn>
+        <publisher>Pearson</publisher>
+        <edition>1</edition>
+        <price>760</price>
+    </book>
+
+    <book>
+        <title>Big Data Analytics</title>
+        <author>Seema Acharya</author>
+        <isbn>9788126562055</isbn>
+        <publisher>Wiley</publisher>
+        <edition>1</edition>
+        <price>690</price>
+    </book>
+
+</bookstore>
